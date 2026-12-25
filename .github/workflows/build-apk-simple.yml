@@ -47,7 +47,7 @@ jobs:
           ./gradlew assembleRelease
       
       - name: Upload APK as Artifact
-        uses: actions/upload-artifact@v3
+        uses: actions/upload-artifact@v4
         with:
           name: hori-apk
           path: android/app/build/outputs/apk/release/
